@@ -1,25 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Renato Vieira — Sistemas, automações e produtos digitais">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050B14"/>
-      <stop offset="0.55" stop-color="#07111D"/>
-      <stop offset="1" stop-color="#0A1B2E"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#00E5C3"/>
-      <stop offset="1" stop-color="#38BDF8"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#12314D" stroke-width="1" opacity="0.45"/>
-    </pattern>
-  </defs>
-  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
-  <rect width="1280" height="320" rx="24" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1280" height="6" rx="3" fill="url(#accent)"/>
-  <circle cx="1130" cy="70" r="150" fill="#00E5C3" opacity="0.07"/>
-  <circle cx="1180" cy="270" r="110" fill="#38BDF8" opacity="0.07"/>
-  <text x="72" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="6" fill="#00E5C3">RENATO VIEIRA</text>
-  <text x="70" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#F2F7FB">Sistemas, automações</text>
-  <text x="70" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#accent)">e produtos digitais</text>
-  <text x="72" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#9DB4C8">IA aplicada à operação real · Solomon · Aurios Hands</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc"><title id="title">Renato Vieira, CEO da AURIOS</title><desc id="desc">Personagem holográfico da AURIOS ao lado do nome de Renato Vieira e da frase tecnologia que entra na rotina e vira produto.</desc>
+<rect width="1280" height="420" fill="#0E0F11"/><path d="M0 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M80 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M160 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M240 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M320 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M400 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M480 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M560 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M640 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M720 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M800 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M880 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M960 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M1040 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M1120 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M1200 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M1280 0V420" stroke="#C8F031" stroke-opacity="0.07"/><path d="M0 0H1280" stroke="#C8F031" stroke-opacity="0.07"/><path d="M0 80H1280" stroke="#C8F031" stroke-opacity="0.07"/><path d="M0 160H1280" stroke="#C8F031" stroke-opacity="0.07"/><path d="M0 240H1280" stroke="#C8F031" stroke-opacity="0.07"/><path d="M0 320H1280" stroke="#C8F031" stroke-opacity="0.07"/><path d="M0 400H1280" stroke="#C8F031" stroke-opacity="0.07"/>
+<rect x="64" y="54" width="52" height="52" rx="8" fill="#C8F031"/><text x="76" y="94" font-family="Geist,Inter,Arial" font-size="42" font-weight="800" fill="#0E0F11">a</text>
+<text x="132" y="76" font-family="Geist Mono,monospace" font-size="15" letter-spacing="4" fill="#C8F031">AURIOS · BRASIL</text>
+<text x="64" y="178" font-family="Geist,Inter,Arial" font-size="76" font-weight="800" letter-spacing="-3" fill="#FAFAF9">Renato Vieira</text>
+<text x="67" y="226" font-family="Geist,Inter,Arial" font-size="27" fill="#D8DAD6">CEO da AURIOS. IA aplicada, sem hype.</text>
+<rect x="64" y="258" width="548" height="54" fill="#C8F031"/><text x="84" y="294" font-family="Geist,Inter,Arial" font-size="25" font-weight="750" fill="#0E0F11">Tecnologia que entra na rotina e vira produto.</text>
+<text x="67" y="356" font-family="Geist Mono,monospace" font-size="14" letter-spacing="1.5" fill="#9EA39B">TITULAR · JAC+ · REVELA · NO AZUL · GESTÃO COMERCIAL</text>
+<g transform="translate(1035 205)">
+ <circle r="151.04" fill="none" stroke="#C8F031" stroke-opacity=".22" stroke-dasharray="3 10"/>
+ <circle r="132.16000000000003" fill="none" stroke="#C8F031" stroke-opacity=".35"/>
+ <path d="M-159.3 92.04H159.3" stroke="#C8F031" stroke-opacity=".45"/>
+ <ellipse cy="120.36" rx="84.96" ry="15.34" fill="#C8F031" opacity=".18"/>
+ <circle r="118" fill="#C8F031"/>
+ <path d="M49.559999999999995 -107.38000000000001 A118 118 0 0 1 49.559999999999995 107.38000000000001 A147.5 147.5 0 0 0 49.559999999999995 -107.38000000000001Z" fill="#0E0F11"/>
+ <path d="M-68.44 -40.120000000000005 Q-40.120000000000005 -61.36 -14.16 -40.120000000000005 M9.44 -40.120000000000005 Q35.4 -61.36 59.0 -40.120000000000005" fill="none" stroke="#0E0F11" stroke-width="8.260000000000002" stroke-linecap="round"/>
+ <ellipse cx="-40.120000000000005" cy="2.36" rx="20.060000000000002" ry="31.860000000000003" fill="#FAFAF9" stroke="#0E0F11" stroke-width="6.49"/>
+ <ellipse cx="21.24" cy="2.36" rx="20.060000000000002" ry="31.860000000000003" fill="#FAFAF9" stroke="#0E0F11" stroke-width="6.49"/>
+ <text x="68.44" y="33.040000000000006" font-family="Geist,Inter,Arial,sans-serif" font-size="56.64" font-weight="800" fill="#C8F031">a</text>
+ <path d="M-118 -21.24H118 M-110.91999999999999 25.96H110.91999999999999 M-92.04 68.44H92.04" stroke="#0E0F11" stroke-opacity=".12"/>
+ </g>
 </svg>
